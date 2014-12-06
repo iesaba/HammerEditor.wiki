@@ -5,13 +5,10 @@
 >もちろん最初は決まって、四角形の部屋をおいてプレイヤーのスポーン位置を作ります。
 >ぶっちゃけた話、小部屋を作ることです。
 
------
  
 
 - **作り方** - ここからはHammerEditorを起動できている前提でお話をします。
 >まずはメニュータブの File > New でマップファイルを作ります。次にブロックツールを使ってみましょう。  
-
------
 
 >>  - ブロックツールとは？ 
 ブラシというものを作るために必要不可欠なツールです。
@@ -23,8 +20,6 @@
 切り替わったら4つあるうちの右上の画面でこんな感じに四角形を作ります。
 ![tutorial01](https://raw.githubusercontent.com/iesaba/HammerEditor/master/k5bj.png)
 できたら ``Enter`` を押してください。右クリックをして**"CreateObject"**でも構いません。
-
------
   
 >このままだとこんな感じに、ワイヤーフレームで表示されます。
 ![tutorial02](https://raw.githubusercontent.com/iesaba/HammerEditor/f648650f1751ba40ed805eeb50eedd57672944a3/VYfx.png)
@@ -42,19 +37,12 @@
 >テクスチャツールのホットキーは
 >>``Shift`` ``+`` ``A`` です。
 
->左のツールバーにある![icon02](https://raw.githubusercontent.com/iesaba/HammerEditor/c725d20ed3b1866e4ac482f44d7edb44877cb935/zLa7.png)
-  これでも構いません。選択したら、
-
---------
-![textool_scr](https://raw.githubusercontent.com/iesaba/HammerEditor/ade0134bb3bf317959e5db78ede7fbffc8641743/jM5g_edited.png)
+>左のツールバーにある![icon02](https://raw.githubusercontent.com/iesaba/HammerEditor/c725d20ed3b1866e4ac482f44d7edb44877cb935/zLa7.png)これでも構いません。選択したら、![textool_scr](https://raw.githubusercontent.com/iesaba/HammerEditor/ade0134bb3bf317959e5db78ede7fbffc8641743/jM5g_edited.png)
 >このような画面が出てくるので、 ``Browse`` を押してください。
 次に、![textool_browse1](https://raw.githubusercontent.com/iesaba/HammerEditor/master/yRMy_edited.png)
 >ブラウズ画面が出てくるので、``Filter``で、``measure``と入力します。そうしますと、左上に![textool_browse2](https://raw.githubusercontent.com/iesaba/HammerEditor/58b295ddae1234b75097d388a2f41e937624160f/X68j.png)
->``dev/dev_blendmeasure``  
-というテクスチャが出てきますので、今回はこれを使用します。選択はダブルクリックで選択できます。
-
------
-![tex_tool](https://raw.githubusercontent.com/iesaba/HammerEditor/4064e5430dca834e5fbdf75b4bc0903af3d0fad9/MHZj.png)
+>``dev/dev_blendmeasure``というテクスチャが出てきますので、今回は使用します。選択はダブルクリックで選択できます。
+![enter image description here](https://raw.githubusercontent.com/iesaba/HammerEditor/4064e5430dca834e5fbdf75b4bc0903af3d0fad9/MHZj.png)
 この画面になったら、4つある画面左上のカメラを見てみます。
 ![camera02](https://raw.githubusercontent.com/iesaba/HammerEditor/8515f7b25da164f687e2d4db2f4105ae47eb17c8/wVV2.png)
 先ほどと同じ画面です。これの上の面を右クリックしてみてください。
@@ -64,4 +52,78 @@
 正しく動作してくれるのは、3D Shaded Textured Polygons というカメラモードです。先ほどのやり方で、変えて見ましょう。
 ![camera04](https://raw.githubusercontent.com/iesaba/HammerEditor/ebc3e6e0de62cd39b7bcb802f8793a34e0aea7a3/GA3T.png)
 今度はちゃんと表示されました。
+ですが、この状態では完全とは言えないので、すべての面にテクスチャを貼ることにします。
+このままテクスチャツールでテクスチャを貼ってもいいのですが、少々手間がかかるので、一気にやってしまいましょう。
 
+-----
+やり方は、まず選択ツールを選択します。
+>> - 選択ツールとは？
+その名の通り、オブジェクトなどを選択するツールです。ブラシを変形させることもできます。
+>>選択ツールのホットキーは ``Shift`` ``+`` ``S`` です。
+
+>左のツールバーにある![slct_tool](https://raw.githubusercontent.com/iesaba/HammerEditor/c87ddb04be0a1d618c7f4a8a93162cd6f5406946/0GPZ.png)でも構いません。
+次にブラシを選択します。選択すると![slcted](https://raw.githubusercontent.com/iesaba/HammerEditor/3323057ab92e58f42d630414b5b837f38efb27a7/RIvE.png)
+>このようにマスクが表示されます。この状態でテクスチャツールに切り替えます。
+
+>切り替えたら、先ほどと同じように``Browse``で``measure``を検索します。左上に出てくる``dev_blendmeasure``を選択し、``Apply`` を押します。
+>![textool](https://raw.githubusercontent.com/iesaba/HammerEditor/db70ae5815b0c5d7085125415656635a3a73c2c3/h0En_edited.png)
+
+-----
+
+テクスチャを貼り付けることができました![textured](https://raw.githubusercontent.com/iesaba/HammerEditor/299aef42f8b4f7147992ae71ce6961347bdd9689/R81Z.png)
+
+>テクスチャは無問題ですが、このままだとプレイヤーがスポーンするスペースがありません。
+プレイヤーがスポーンするには最低でも**73units**必要です。
+ここで初めて登場しますが、CS:GOのみならず、Valve系統のゲームでの寸法は**Units**です。
+Unitsという概念が存在する以上、すべてUnits計算で作らないといけません。
+ですが、別にとても細かい作りにしない場合はそんなにこだわらなくても対して変わりません。
+
+>> 1  =   0.75"   =   19.05mm
+     2  =   1.5"    =   38.10mm
+     4  =   3"      =   76.20mm
+     8  =   6"      =  152.40mm
+    16  =   1'      =  304.80mm
+    32  =   2'      =  609.60mm
+    64  =   4'      =    1.22m
+   128  =   8'      =    2.44m
+   160  =  10'      =    3.05m
+   256  =  16'      =    4.88m
+   512  =  32'      =    9.75m
+Valve公式サイトより引用 - [引用元](https://developer.valvesoftware.com/wiki/Dimensions)
+
+>といった具合に、変換するとこんなかんじですが、いちいち気にしていたら作業も進みが悪くなるので、深く考えずにやりましょう。
+で、なぜこの話をしたかというと、プレイヤーやモデルなどにもUnitsという概念が存在するのです。
+
+-----
+
+- どういうことだってばよ。
+>簡単な話、プレイヤーより大きいサイズのスポーン場所を作らないとプレイヤースポーンはうまく動作してくれないのです。
+プレイヤーサイズは
+>>高さ - 72 
+しゃがみ - 54
+横幅 - 32
+*すべてUnits
+
+>という感じです。つまり、スポーンポイントは 72, 32, Unitsよりも大きく作らなければなりません。
+>極端な話、73, 33, で作っても良いのですが、上手く動作するかはわかりません。
+ということで、一番最初に作ったブラシのサイズは幅が512unitsあるのです。
+が、しかし縦幅は64unitsしか存在しないので、このままだとプレイヤーが壁の中にスポーンすることになります。
+
+-----
+- *かべのなかにいる*
+>というわけで、ブラシのサイズを変えます。
+先ほどの選択ツールに切り替えます。
+次に右下、もしくは左下の画面でこの通りのサイズまで形を変えます。
+選択範囲のふちを選択して、ドラッグすると形を変えられます。
+![size](https://raw.githubusercontent.com/iesaba/HammerEditor/299aef42f8b4f7147992ae71ce6961347bdd9689/CpP2.png)
+
+大きさは変えられましたが、このままだとまだプレイヤーが正しくスポーンできないので、今度は中に空洞を作ることにします。
+選択ツールのまま、4つの画面のうち、グリッドが表示されている画面で、ブラシを選択します。
+グリッドとは、ぶっちゃけちゃうと線です。縦と横に均等に線が表示されています。これを**グリッド**と呼びます。上の画像で言えば右上と左下、右下の画面がグリッドが表示されています。
+
+>選択したら、右クリックを押します。そうするとサブメニューが出るので、``Make Hollow``を選択してください。
+![submenu](https://raw.githubusercontent.com/iesaba/HammerEditor/bc218cb31c2bda2efa29c68890d2b8c88d87876a/suZ0_edited.png)
+
+>すると、こんなのが出てくるので、
+![hollow](https://raw.githubusercontent.com/iesaba/HammerEditor/63b295dbc157b7b7e6d1ea06fb6269e2d880e26f/Tutorial-01/HoWD.png)
+別にこの数値のままでも問題なので、このままOKを押します。
