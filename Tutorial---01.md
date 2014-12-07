@@ -17,9 +17,9 @@
 なくてはならないものと思ってくれれば良いです。
 
 >``Shift`` ``+`` ``B``　でブロックツールに切り替えます。 
-もちろん左のツールバーにある、上から5番めのこれ![icon01](https://raw.githubusercontent.com/iesaba/HammerEditor/master/f0jZ.png)でも構いません。
+もちろん左のツールバーにある、上から5番めのこれ![icon01](https://raw.githubusercontent.com/iesaba/HammerEditor/91693d46cd3450c7e7ca81c84ba50eb955903143/Tutorial-01/f0jZ.png)でも構いません。
 切り替わったら4つあるうちの右上の画面でこんな感じに四角形を作ります。
-![tutorial01](https://raw.githubusercontent.com/iesaba/HammerEditor/master/k5bj.png)
+![tutorial01](https://raw.githubusercontent.com/iesaba/HammerEditor/91693d46cd3450c7e7ca81c84ba50eb955903143/Tutorial-01/k5bj.png)
 できたら ``Enter`` を押してください。右クリックをして**"CreateObject"**でも構いません。
   
 >このままだとこんな感じに、ワイヤーフレームで表示されます。
