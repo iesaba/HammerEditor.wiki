@@ -159,4 +159,52 @@ Valve公式サイトより引用 - [引用元](https://developer.valvesoftware.c
 >>- エンティティツールとは？
 エンティティは上記の通り。エンティティツールはそのエンティティを設置するためのツールです。ホットキーは、``Shift`` ``+`` ``E``です。
 
->これ
+>これ![entityicon](https://raw.githubusercontent.com/iesaba/HammerEditor/dfd581620c974c2e38be095bcbafc370abd70011/Tutorial-01/Ylua.png)でも構いません。
+>切り替えたら、まずは右のツールバーを見てください。  
+![toolbar](https://raw.githubusercontent.com/iesaba/HammerEditor/0b75ce47bcb2e61c45645c025aad2d2ecd1aae09/Tutorial-01/7qMb_edited.png)  
+`Objects`が`info_player_terrorist`であればOKです。
+では、適当な場所を左クリックして設置してみましょう。  
+![entity01](https://raw.githubusercontent.com/iesaba/HammerEditor/3a6887989fe88d5b61cb370a13d4921cea02f03e/Tutorial-01/VxPa.png)  
+こうなりました。  
+![set](https://raw.githubusercontent.com/iesaba/HammerEditor/master/Tutorial-01/ZTA8.png)  
+このままだと、腰から下が埋まってしまっているので上手くスポーンはしてくれません。なので、選択ツールを使って少し上に移動させます。 
+ 
+>こんなかんじ  
+![set1](https://raw.githubusercontent.com/iesaba/HammerEditor/master/Tutorial-01/b34o.png)  
+見て分かる通り、スポーンするプレイヤーはTRです。
+CTをスポーンさせることも可能ですが、今は特に必要ないのでこのまま続けます。  
+
+>上手く設置できた！だけどまだ足りないものがあります。そう**光**がありません。マップを作るにあたって光はとても重要な要素です。これがないとおかしなライティングになってしまったり、マップを作成することができなかったりするので、ちゃんとライトは設置するようにしましょう。
+
+>ライトは`light`というエンティティ名です。他にもいろいろな光源がありまして、太陽の光を再現する`env_sun`、環境光を作る`light_environment`、指定した角度に光を作り出す`light_spot`といったエンティティがあります。
+>今回は、通常の光源の`light`を使用します。
+
+>設置する場所は、ここにします。   
+>![light01](https://raw.githubusercontent.com/iesaba/HammerEditor/5f3e2ec4569abaf30e2061c13505aabe8e60ddf5/Tutorial-01/NLBL.png)  
+>変な場所にできてしまった場合は、選択ツールで移動させます。今回はここにしました。  
+>![light02](https://raw.githubusercontent.com/iesaba/HammerEditor/5f3e2ec4569abaf30e2061c13505aabe8e60ddf5/Tutorial-01/LfKm.png)  
+>光源もおいたし、プレイヤースポーンもおいた、スポーン場所はちゃんとなってる！。ということで、マップをビルドしてみましょう。
+
+>マップをビルド(コンパイル)するには、まず  
+>File > Run Map    を選択してください。  
+
+>>ビルドのホットキーは `F9`　です。  
+
+>そうしますと、マップの保存先が出てきますので、
+>![save_01](https://raw.githubusercontent.com/iesaba/HammerEditor/a066ce1bfe69749bd631e2e68d6fe9fb38031a7e/Tutorial-01/42Rc.png)  
+>適当な場所に保存しましょう。  
+>保存する際には、マップ名が必要なのでマップ名を入力します。その後、保存を押しましょう。
+>![save_02](https://raw.githubusercontent.com/iesaba/HammerEditor/a066ce1bfe69749bd631e2e68d6fe9fb38031a7e/Tutorial-01/ECse_edited.png)  
+>保存を押すと、ビルド設定の画面が出ます。  
+>![build](https://raw.githubusercontent.com/iesaba/HammerEditor/a066ce1bfe69749bd631e2e68d6fe9fb38031a7e/Tutorial-01/S0Wg_edited.png)  
+>ですが今回は、特に設定することもないのでこのままOKを押してください。
+>そうすると、コマンドプロンプトのようなものが立ち上がりますが、すぐに消えてしまいます。これはマップのビルド状況を表したパラメータなどが書かれているものです。マップに何かしらバグなどがある場合、ここに赤い文字で何かしら書かれます。そしてログとして書き出されます。ですが今回は特にエラーもなくビルドできると思うのですぐに消えると思います。
+
+>しばらくすると、CS:GOが立ち上がります。
+陣営はTRしか置いていないのでTRを選択します。
+
+>すると、ちゃんとスポーンしてくれました。
+![spawned](https://raw.githubusercontent.com/iesaba/HammerEditor/a066ce1bfe69749bd631e2e68d6fe9fb38031a7e/Tutorial-01/sNRu.png)    
+
+>購入もBOTもありませんが、とりあえずは完成です。
+>次は、対人戦(BOT戦)も可能にしてみましょう。
