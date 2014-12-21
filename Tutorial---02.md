@@ -26,9 +26,9 @@
 ![player_entity_2](https://raw.githubusercontent.com/iesaba/HammerEditor/master/Totorial-02/2014y12m18d_164957638.jpg)  
 置けたら、今度は２つ選択したまま右クリックを押して、Transformを選択します。`Ctrl` `+` `M`でも構いません。  
 ![transform](https://raw.githubusercontent.com/iesaba/HammerEditor/master/Totorial-02/2014y12m18d_165105036_edited.png)  
-そうするとこのような画面が出てくるので、
+そうするとこのような画面が出てくるので、  
 ![transform_1](https://raw.githubusercontent.com/iesaba/HammerEditor/master/Totorial-02/2014y12m18d_165159902.jpg)  
-`Z`軸に180と入力します。
+`Z`軸に180と入力します。  
 ![transform_2](https://raw.githubusercontent.com/iesaba/HammerEditor/master/Totorial-02/2014y12m18d_165205918.jpg)  
 トランスフォームは3種類あり、Rotateは方向を変えます。Scaleは大きさ、Moveは移動です。
 どれも`X` `Y` `Z`の軸を指定して行います。軸を理解していないと、後々苦労すると思うので、覚えておいてください。今回は`Z`軸を支点としていますので、Topビューから見た時の角度ということです。OKを押すとこのような向きになると思います。  
