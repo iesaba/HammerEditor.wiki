@@ -3,7 +3,7 @@
 CheatSheet  - Entity list
 coming soon.
 ****
-
+![](https://raw.githubusercontent.com/iesaba/HammerEditor/master/2015y01m29d_173346265.png)
 Document - Tutorial
 coming soon.
 ****
