@@ -1,4 +1,4 @@
-## かんたん **HammerEditor**##
+かんたん **HammerEditor**
 
 **CS:GOでマップを作る**
 そのためにはHammerEditorを使って作る必要があります。
